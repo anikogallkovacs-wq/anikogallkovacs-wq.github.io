@@ -1,0 +1,35 @@
+{{/* Saját blokk: PhD kutatás fotóval és a kutatási modell ábrájával */}}
+{{ $b := dict }}{{ if reflect.IsMap . }}{{ $b = or (index . "wcBlock") (index . "block") dict }}{{ end }}
+{{ $c := $b.content | default dict }}
+<div class="ag-section">
+  {{ with $c.title }}<h2 class="ag-section__title">{{ . }}</h2>{{ end }}
+  <div class="ag-research">
+    {{ with $c.image }}
+    <figure class="ag-research__media">
+      <img src="{{ . | relURL }}" alt="{{ $c.image_alt | default "" }}" width="1200" height="900" loading="lazy" />
+      {{ with $c.image_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+    <div class="ag-research__text">
+      {{ with $c.subtitle }}<p class="ag-research__subtitle">{{ . }}</p>{{ end }}
+      {{ with $c.text }}<div class="ag-research__body">{{ . | markdownify }}</div>{{ end }}
+      {{ with $c.link }}<a class="ag-btn ag-btn--ghost" href="{{ .url | relLangURL }}">{{ .text }}</a>{{ end }}
+    </div>
+  </div>
+
+  {{ with $c.model }}
+  <div class="ag-model" role="img" aria-label="{{ .aria | default "A kutatási modell ábrája" }}">
+    {{ with .title }}<p class="ag-model__title">{{ . }}</p>{{ end }}
+    <div class="ag-model__grid">
+      <div class="ag-model__factors">
+        {{ range .factors }}<div class="ag-model__factor">{{ . }}</div>{{ end }}
+      </div>
+      <div class="ag-model__arrow" aria-hidden="true">
+        <svg viewBox="0 0 60 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h54M46 4l10 8-10 8"/></svg>
+      </div>
+      <div class="ag-model__outcome">{{ .outcome }}</div>
+    </div>
+    {{ with .note }}<p class="ag-model__note">{{ . }}</p>{{ end }}
+  </div>
+  {{ end }}
+</div>

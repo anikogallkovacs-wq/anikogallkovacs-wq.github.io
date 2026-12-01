@@ -1,0 +1,115 @@
+<style>
+  /* ============================================================
+     Betűtípusok – saját tárolás (nem a Google szervereiről)
+     Lora (címek) és Source Sans 3 (szöveg), SIL Open Font License
+     ============================================================ */
+  @font-face {
+    font-family: "Lora";
+    src: url("{{ "fonts/lora.woff" | relURL }}") format("woff");
+    font-weight: 400 700; font-style: normal; font-display: swap;
+  }
+  @font-face {
+    font-family: "Lora";
+    src: url("{{ "fonts/lora-italic.woff" | relURL }}") format("woff");
+    font-weight: 400 700; font-style: italic; font-display: swap;
+  }
+  @font-face {
+    font-family: "Source Sans 3";
+    src: url("{{ "fonts/sourcesans3.woff" | relURL }}") format("woff");
+    font-weight: 200 900; font-style: normal; font-display: swap;
+  }
+  @font-face {
+    font-family: "Source Sans 3";
+    src: url("{{ "fonts/sourcesans3-italic.woff" | relURL }}") format("woff");
+    font-weight: 200 900; font-style: italic; font-display: swap;
+  }
+
+  /* ============================================================
+     Színek – menta / ekrü
+     ============================================================ */
+  :root {
+    --hb-font-family-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+    --hb-font-body: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+    --hb-font-heading: "Lora", Georgia, serif;
+    --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+    --font-serif: "Lora", Georgia, serif;
+    --hb-font-weight-heading: 600;
+    --hb-font-tracking-heading: -0.01em;
+
+    /* menta */
+    --color-primary-50:  #eef8f3;
+    --color-primary-100: #d6efe3;
+    --color-primary-200: #aedfc8;
+    --color-primary-300: #80cbaa;
+    --color-primary-400: #56b48d;
+    --color-primary-500: #3a9a76;
+    --color-primary-600: #2d7d60;
+    --color-primary-700: #26644e;
+    --color-primary-800: #214f40;
+    --color-primary-900: #1c4135;
+    --color-primary-950: #0f241d;
+    /* ekrü / homok */
+    --color-secondary-50:  #fbf8f1;
+    --color-secondary-100: #f5efe2;
+    --color-secondary-200: #eadfc6;
+    --color-secondary-300: #dcc9a3;
+    --color-secondary-400: #c9ae7c;
+    --color-secondary-500: #b8955e;
+    --color-secondary-600: #9c7a48;
+    --color-secondary-700: #7d613b;
+    --color-secondary-800: #654f33;
+    --color-secondary-900: #53422c;
+    --color-secondary-950: #2d2316;
+
+    --hb-color-background: #f7f3ea;
+    --hb-color-foreground: #263330;
+    --hb-color-header-bg: #efe8da;
+    --hb-color-header-fg: #263330;
+    --hb-color-footer-bg: #efe8da;
+    --hb-color-footer-fg: #263330;
+
+    --ag-mint: #3a9a76;
+    --ag-mint-soft: #d6efe3;
+    --ag-ecru: #f7f3ea;
+    --ag-ecru-deep: #efe8da;
+    --ag-card: #fffdf8;
+    --ag-ink: #263330;
+    --ag-muted: #5b6b66;
+  }
+  .dark {
+    --color-primary-50:  #eef8f3;
+    --color-primary-100: #d6efe3;
+    --color-primary-200: #aedfc8;
+    --color-primary-300: #80cbaa;
+    --color-primary-400: #56b48d;
+    --color-primary-500: #3a9a76;
+    --color-primary-600: #2d7d60;
+    --color-primary-700: #26644e;
+    --color-primary-800: #214f40;
+    --color-primary-900: #1c4135;
+    --color-primary-950: #0f241d;
+    --color-secondary-500: #b8955e;
+
+    --hb-color-background: #17211e;
+    --hb-color-foreground: #ede8dc;
+    --hb-color-header-bg: #121a17;
+    --hb-color-header-fg: #ede8dc;
+    --hb-color-footer-bg: #121a17;
+    --hb-color-footer-fg: #ede8dc;
+
+    --ag-mint: #80cbaa;
+    --ag-mint-soft: #1c4135;
+    --ag-ecru: #17211e;
+    --ag-ecru-deep: #1e2a26;
+    --ag-card: #1e2a26;
+    --ag-ink: #ede8dc;
+    --ag-muted: #b5bfb9;
+  }
+  body {
+    font-family: var(--hb-font-body);
+    font-size: 1.075rem;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--hb-font-heading);
+  }
+</style>

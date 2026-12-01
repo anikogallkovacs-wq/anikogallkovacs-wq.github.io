@@ -1,0 +1,21 @@
+{{/* Saját nyitóblokk: név, titulus, fő üzenet, rövid bemutatkozás, gombok, portré */}}
+{{ $b := dict }}{{ if reflect.IsMap . }}{{ $b = or (index . "wcBlock") (index . "block") dict }}{{ end }}
+{{ $c := $b.content | default dict }}
+<div class="ag-hero">
+  <div class="ag-hero__text">
+    {{ with $c.name }}<h1 class="ag-hero__name">{{ . }}</h1>{{ end }}
+    {{ with $c.role }}<p class="ag-hero__role">{{ . }}</p>{{ end }}
+    {{ with $c.tagline }}<p class="ag-hero__tagline">{{ . | markdownify }}</p>{{ end }}
+    {{ with $c.text }}<div class="ag-hero__intro">{{ . | markdownify }}</div>{{ end }}
+    {{ with $c.buttons }}
+    <div class="ag-hero__buttons">
+      {{ range . }}<a class="ag-btn{{ if .secondary }} ag-btn--ghost{{ end }}" href="{{ .url | relLangURL }}">{{ .text }}</a>{{ end }}
+    </div>
+    {{ end }}
+  </div>
+  {{ with $c.image }}
+  <div class="ag-hero__media">
+    <img src="{{ . | relURL }}" alt="{{ $c.name }}" width="800" height="1000" />
+  </div>
+  {{ end }}
+</div>
