@@ -61,20 +61,25 @@
     --color-secondary-900: #53422c;
     --color-secondary-950: #2d2316;
 
-    --hb-color-background: #f7f3ea;
-    --hb-color-foreground: #263330;
-    --hb-color-header-bg: #efe8da;
-    --hb-color-header-fg: #263330;
-    --hb-color-footer-bg: #efe8da;
-    --hb-color-footer-fg: #263330;
+    --hb-color-background: #f8f5ee;
+    --hb-color-foreground: #24312d;
+    --hb-color-header-bg: #f3eee3;
+    --hb-color-header-fg: #24312d;
+    --hb-color-footer-bg: #eaf4ee;
+    --hb-color-footer-fg: #24312d;
 
-    --ag-mint: #3a9a76;
-    --ag-mint-soft: #d6efe3;
-    --ag-ecru: #f7f3ea;
-    --ag-ecru-deep: #efe8da;
+    --ag-mint: #2f8f6c;          /* szöveg-kiemelés: elég sötét az olvashatósághoz */
+    --ag-mint-bright: #8fd3b6;   /* gombok, felületek: friss, világos menta */
+    --ag-mint-soft: #dcf1e6;
+    --ag-on-mint: #16302a;
+    --ag-ecru: #f8f5ee;
+    --ag-ecru-deep: #f0e9db;
+    --ag-grad: linear-gradient(135deg, #f3ecdd 0%, #e4f3ea 100%);
+    --ag-grad-mint: linear-gradient(135deg, #bfe8d5 0%, #e9f6ef 100%);
     --ag-card: #fffdf8;
-    --ag-ink: #263330;
-    --ag-muted: #5b6b66;
+    --ag-ink: #24312d;
+    --ag-muted: #55665f;
+    --ag-hero-fade: 248, 245, 238;
   }
   .dark {
     --color-primary-50:  #eef8f3;
@@ -90,20 +95,25 @@
     --color-primary-950: #0f241d;
     --color-secondary-500: #b8955e;
 
-    --hb-color-background: #17211e;
-    --hb-color-foreground: #ede8dc;
-    --hb-color-header-bg: #121a17;
-    --hb-color-header-fg: #ede8dc;
-    --hb-color-footer-bg: #121a17;
-    --hb-color-footer-fg: #ede8dc;
+    --hb-color-background: #1f2b28;
+    --hb-color-foreground: #f2eee4;
+    --hb-color-header-bg: #1a2522;
+    --hb-color-header-fg: #f2eee4;
+    --hb-color-footer-bg: #1a2522;
+    --hb-color-footer-fg: #f2eee4;
 
-    --ag-mint: #80cbaa;
-    --ag-mint-soft: #1c4135;
-    --ag-ecru: #17211e;
-    --ag-ecru-deep: #1e2a26;
-    --ag-card: #1e2a26;
-    --ag-ink: #ede8dc;
-    --ag-muted: #b5bfb9;
+    --ag-mint: #9adcc0;
+    --ag-mint-bright: #8fd3b6;
+    --ag-mint-soft: #2c4a40;
+    --ag-on-mint: #16302a;
+    --ag-ecru: #1f2b28;
+    --ag-ecru-deep: #273733;
+    --ag-grad: linear-gradient(135deg, #273733 0%, #2b4239 100%);
+    --ag-grad-mint: linear-gradient(135deg, #2f5546 0%, #273a34 100%);
+    --ag-card: #2a3a36;
+    --ag-ink: #f2eee4;
+    --ag-muted: #c3ccc7;
+    --ag-hero-fade: 31, 43, 40;
   }
   body {
     font-family: var(--hb-font-body);

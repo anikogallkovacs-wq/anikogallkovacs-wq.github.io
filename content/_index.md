@@ -7,12 +7,14 @@ sections:
   - block: ag-hero
     id: bemutatkozas
     content:
+      layout: full
       name: Gáll Anikó
       role: Munkahelyi jóllét kutató | HR szakértő
       tagline: 'Abban segítek, hogy a hétfő reggeli ébredés gondolata ugyanolyan jó érzéssel töltsön el, mint a péntek esti pihenésé.'
       text: |-
-        Több mint 10 éve dolgozom a HR és a szervezetfejlesztés területén, jelenleg egy technológiai vállalatnál felelek a HR és a jóllét területéért. Doktori kutatásomban azt vizsgálom, mitől lesznek a munkahelyi jólléti gyakorlatok valóban eredményesek.
-      image: images/aniko-portre.jpg
+        Doktori kutatásomban azt vizsgálom, mitől lesznek a munkahelyi jólléti gyakorlatok valóban eredményesek – a tudást pedig közérthetően osztom meg.
+      image: images/nyito-hid.jpg
+      image_alt: Gáll Anikó egy fahídon, nádas előtt
       buttons:
         - text: Bővebben rólam
           url: about/
@@ -58,6 +60,21 @@ sections:
         outcome: A jólléti gyakorlatok észlelt eredményessége
         note: A nyíl a kutatásban vizsgált kapcsolatokat jelöli – ezek a kutatás kérdései, nem igazolt hatások.
 
+  - block: ag-split
+    id: rolam-roviden
+    content:
+      tone: ecru
+      image: images/aniko-nevet.jpg
+      image_alt: Gáll Anikó nevet
+      image_side: right
+      eyebrow: Rólam
+      title: Emberközpontú szervezetek, kutatásalapon
+      text: |-
+        Több mint 10 éve dolgozom a HR és a szervezetfejlesztés területén. Mindvégig az foglalkoztatott, hogyan lehet olyan szervezetet építeni, amely jó hely az embereknek, és közben az üzleti célokat is támogatja.
+      button:
+        text: Bővebben rólam
+        url: about/
+
   - block: collection
     id: posts
     content:
@@ -88,4 +105,17 @@ sections:
       columns: '1'
       spacing:
         padding: [0, 0, '3rem', 0]
+  - block: ag-split
+    id: beszelgessunk
+    content:
+      tone: mint
+      image: images/aniko-karba-tett.jpg
+      image_alt: Gáll Anikó karba tett kézzel, mosolyogva
+      image_side: left
+      title: Beszélgessünk!
+      text: |-
+        Ha kérdésed van a munkahelyi jólléttel kapcsolatban, vagy szeretnél együttműködni, keress bátran!
+      button:
+        text: Kapcsolat
+        url: contact/
 ---

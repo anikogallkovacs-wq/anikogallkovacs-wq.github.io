@@ -1,0 +1,20 @@
+{{/* Saját blokk: kép + szöveg egymás mellett (cikcakk). image_side: left/right, tone: plain/ecru/mint */}}
+{{ $b := dict }}{{ if reflect.IsMap . }}{{ $b = or (index . "wcBlock") (index . "block") dict }}{{ end }}
+{{ $c := $b.content | default dict }}
+{{ $side := $c.image_side | default "left" }}
+{{ $tone := $c.tone | default "plain" }}
+<div class="ag-split ag-split--{{ $tone }}">
+  <div class="ag-split__inner{{ if eq $side "right" }} ag-split__inner--reverse{{ end }}">
+    {{ with $c.image }}
+    <div class="ag-split__media">
+      <img src="{{ . | relURL }}" alt="{{ $c.image_alt | default "" }}" width="720" height="900" loading="lazy" />
+    </div>
+    {{ end }}
+    <div class="ag-split__text">
+      {{ with $c.eyebrow }}<p class="ag-split__eyebrow">{{ . }}</p>{{ end }}
+      {{ with $c.title }}<h2 class="ag-split__title">{{ . }}</h2>{{ end }}
+      {{ with $c.text }}<div class="ag-split__body">{{ . | markdownify }}</div>{{ end }}
+      {{ with $c.button }}<a class="ag-btn{{ if .secondary }} ag-btn--ghost{{ end }}" href="{{ .url | relLangURL }}">{{ .text }}</a>{{ end }}
+    </div>
+  </div>
+</div>
