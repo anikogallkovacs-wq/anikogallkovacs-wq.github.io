@@ -44,7 +44,7 @@ sections:
       subtitle: Kutatásalapú írások a munkahelyi jóllétről
       text: ''
       page_type: blog
-      count: 5
+      count: 3
       filters:
         author: ''
         category: ''
@@ -57,4 +57,14 @@ sections:
       view: card
       spacing:
         padding: [0, 0, 0, 0]
+  - block: markdown
+    id: posts-more
+    content:
+      title: ''
+      text: |-
+        [Összes írás a Tudástárban →](blog/)
+    design:
+      columns: '1'
+      spacing:
+        padding: [0, 0, '3rem', 0]
 ---

@@ -82,4 +82,56 @@
     display: block;
     clear: both;
   }
+
+  /* --- Főoldal: Tudástár – 3 legfrissebb írás egymás mellett, kerek képpel --- */
+  #posts .container {
+    max-width: 72rem;
+  }
+  @media (min-width: 768px) {
+    #posts .container {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2.5rem;
+    }
+  }
+  #posts [role="article"] {
+    background: transparent;
+    box-shadow: none;
+    --tw-ring-shadow: 0 0 #0000;
+    text-align: center;
+    overflow: visible;
+  }
+  #posts [role="article"]:hover {
+    transform: none;
+  }
+  #posts [role="article"] > div:first-child {
+    width: 11rem;
+    height: 11rem;
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+    border-radius: 9999px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s ease;
+  }
+  #posts [role="article"]:hover > div:first-child {
+    transform: scale(1.04);
+  }
+  #posts [role="article"] > div:first-child img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  #posts [role="article"] > div:last-child {
+    padding: 1.25rem 0.5rem 0;
+  }
+  /* címke, szerző/dátum sor és „Read more” elrejtése */
+  #posts [role="article"] > div:last-child > div.flex:first-child,
+  #posts [role="article"] .border-t {
+    display: none;
+  }
+  #section-posts-more {
+    text-align: center;
+  }
+  #posts-more {
+    text-align: center;
+  }
 </style>
