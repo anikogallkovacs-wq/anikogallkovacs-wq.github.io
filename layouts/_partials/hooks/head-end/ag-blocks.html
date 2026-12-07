@@ -211,4 +211,36 @@
 
   /* Tudástár: több levegő a cím fölött */
   #posts.hbb-section { padding-top: 5rem !important; }
+
+  /* Menüsor: a név (brand) elrejtése */
+  .navbar-brand { display: none !important; }
+
+  /* Nyelvváltó: egyetlen felirat (HU oldalon „ENG”, EN oldalon „HU”), egy kattintással vált */
+  [data-hb-language-chooser] { display: none !important; }
+  [data-hb-language-chooser] + ul {
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    --tw-ring-shadow: 0 0 #0000 !important;
+    overflow: visible !important;
+  }
+  [data-hb-language-chooser] + ul a {
+    font-size: 0 !important;
+    padding: 0.25rem 0.35rem !important;
+    background: transparent !important;
+  }
+  [data-hb-language-chooser] + ul a::after {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--hb-color-header-fg);
+  }
+  [data-hb-language-chooser] + ul a:hover::after { color: var(--ag-mint); }
+  html[lang="hu"] [data-hb-language-chooser] + ul a::after { content: "ENG"; }
+  html[lang="en"] [data-hb-language-chooser] + ul a::after { content: "HU"; }
 </style>

@@ -1,0 +1,46 @@
+
+# Display name
+title: Anikó Gáll
+
+# Role/position
+role: Workplace Wellbeing Researcher | HR Expert
+
+# Short bio
+bio: |
+  ![Anikó Gáll](/images/aniko-nevet.jpg)
+
+  I have worked in HR and organisational development for more than 10 years, and during this time I have been involved in almost every stage of the employee lifecycle – from recruitment and onboarding through leadership and employee development to offboarding. Throughout, I have been driven by the question of how to build organisations that are good places for people while also supporting business goals.
+
+  I am currently responsible for HR and wellbeing at a technology company of more than 50 employees, working closely with the leadership team. In recent years, I was part of the company's growth from 34 to 53 employees in 18 months – outside Budapest, with office-based work, in a highly competitive IT labour market. This growth also changed how the company operates: supporting senior leadership, I helped establish a new structure built around eight department leads, and strengthen internal communication and processes. During this period, the company was also included in the BÉT 50 and the Financial Times FT1000 rankings.
+
+  I also worked on developing the company's wellbeing initiatives, and I am glad that the company placed third at the 2025 BenefitPrize workplace wellbeing awards.
+
+  I am most drawn to organisational development, partnering with leaders, supporting change and building cohesive workplace communities. My personal motivation is simple: we spend a large part of our waking lives at work, so I believe it matters that work feels good and that we find meaning, purpose and joy in it. This is what I look for in my own work, and what I would like to help others with – both as a researcher and in practice.
+
+# Social/profile links
+profiles:
+  - icon: at-symbol
+    url: 'mailto:aniko.gall.kovacs@gmail.com'
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/gallaniko/
+    label: LinkedIn
+
+# Education
+education:
+  - area: Innovation Management (doctoral programme)
+    institution: Óbuda University
+    date_start: '2024-01-01'
+    date_end: ''
+  - area: HR / Organisational Development
+    icon: hero/briefcase
+    institution: ''
+    date_start: ''
+    date_end: ''
+
+# Interests
+interests:
+  - Workplace wellbeing
+  - Organisational culture
+  - Leadership development
+  - Wellbeing programmes

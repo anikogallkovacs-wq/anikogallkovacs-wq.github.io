@@ -1,17 +1,17 @@
-# Navigáció
+# Navigáció – magyar
 main:
   - name: Főoldal
-    url: /
+    pageRef: /
     weight: 10
   - name: Rólam
-    url: about/
+    pageRef: /about
     weight: 20
   - name: Tudástár
-    url: blog/
+    pageRef: /blog
     weight: 30
   - name: PhD kutatás
-    url: phd/
+    pageRef: /phd
     weight: 40
   - name: Kapcsolat
-    url: contact/
+    pageRef: /contact
     weight: 50

@@ -13,7 +13,7 @@ A doktori kutatásom erre a kérdésre keresi a választ: **milyen szerepet ját
 
 ## Miért fontos ez?
 
-Sok vállalatnál a wellbeing programok kimerülnek egy-egy gyümölcskosárban vagy alkalmi csapatépítőben. A kutatások azonban azt mutatják, hogy az ilyen felszíni beavatkozások önmagukban nem javítják a dolgozói jóllétet – sőt, cinizmust válthatnak ki, ha nem illeszkednek a szervezeti kultúrába.
+Sok vállalatnál a wellbeing programok kimerülnek egy-egy gyümölcskosárban vagy alkalmi csapatépítőben. Tapasztalataim szerint ezek a kezdeményezések jó szándékúak, de önmagukban ritkán hoznak tartós változást – különösen akkor, ha nem illeszkednek a szervezeti kultúrába.
 
 A kutatásom azt vizsgálja, hogyan lehet ezt **másképp** csinálni.
 

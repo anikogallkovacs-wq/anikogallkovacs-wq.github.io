@@ -12,7 +12,7 @@ baseURL: 'https://anikogallkovacs-wq.github.io/'
 ## LANGUAGE
 ############################
 
-defaultContentLanguage: en
+defaultContentLanguage: hu
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
 removePathAccents: true

@@ -1,0 +1,17 @@
+# Navigation – English
+main:
+  - name: Home
+    pageRef: /
+    weight: 10
+  - name: About
+    pageRef: /about
+    weight: 20
+  - name: Knowledge Hub
+    pageRef: /blog
+    weight: 30
+  - name: PhD Research
+    pageRef: /phd
+    weight: 40
+  - name: Contact
+    pageRef: /contact
+    weight: 50

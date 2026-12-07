@@ -1,3 +1,11 @@
-# Nyelvi beállítás
-en:
+# Nyelvi beállítás – magyar az alapnyelv, angol az /en/ alatt
+hu:
   locale: hu
+  languageName: HU
+  title: Gáll Anikó
+  weight: 1
+en:
+  locale: en
+  languageName: EN
+  title: Anikó Gáll
+  weight: 2
